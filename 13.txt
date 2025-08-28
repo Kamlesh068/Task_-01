@@ -1,0 +1,5 @@
+employeeNumber  
+EmployeeNumber  
+employeenumber
+
+Ans - A. These statements refer to different variables.
