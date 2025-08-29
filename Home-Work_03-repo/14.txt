@@ -1,0 +1,6 @@
+A. x, y, z = 10, 20, 30   (Valid)
+B. x, y, z = 10, 'Hello', True  (Valid)
+C. x = 10, y ='Hello', z = True  (Syntax error)
+D. None of the above
+
+correct ans: C
